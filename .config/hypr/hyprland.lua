@@ -81,10 +81,7 @@ hl.animation({
 })
 hl.animation({
     leaf = "borderangle",
-    enabled = true,
-    speed = 10,
-    bezier = "liner",
-    style = "loop",
+    enabled = false,
 })
 hl.animation({
     leaf = "fade",
@@ -262,8 +259,8 @@ hl.config({
     },
     general = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        gaps_in = 3,
-        gaps_out =3,
+        gaps_in = 4,
+        gaps_out =4,
         border_size = 0,
         col = {
             active_border = { colors = { "rgb(ff0048)", "rgb(ff0048)" }, angle = 45 },
@@ -275,11 +272,11 @@ hl.config({
     },
     decoration = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        rounding = 4,
+        rounding = 6,
         blur = {
             enabled = true,
-            size = 8,
-            passes = 4,
+            size = 4,
+            passes = 1,
             new_optimizations = true,
             vibrancy = 0.1696,
         },
@@ -306,7 +303,7 @@ hl.config({
         force_default_wallpaper = 0, -- Set to 0 or 1 to disable the anime mascot wallpapers
         mouse_move_enables_dpms = true,
         key_press_enables_dpms = true,
-	 vrr = 0
+	 vrr = 1
     },
     hl.device({
     name = "elan2841:00-04f3:31ad-touchpad",
