@@ -20,7 +20,8 @@ done
 # CAVA configuration
 cat > "$CONFIG" <<EOF
 [general]
-bars = 18
+bars = 20
+framerate = 30
 
 [input]
 method = pulse

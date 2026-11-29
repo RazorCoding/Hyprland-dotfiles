@@ -100,7 +100,8 @@
 
 #custom-cava
 {
-	font-size: 25px;
+	font-size: 32px;
+        padding: 0 10px;
         color: rgba(207, 17, 17,0.7);   /* transparent red */
 }
 
