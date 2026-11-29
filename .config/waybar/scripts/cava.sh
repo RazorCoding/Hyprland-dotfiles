@@ -22,7 +22,6 @@ cat > "$CONFIG" <<EOF
 [general]
 bars = 20
 framerate = 30
-
 [input]
 method = pulse
 
