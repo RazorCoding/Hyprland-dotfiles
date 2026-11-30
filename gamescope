@@ -1,1 +1,1 @@
-PROTON_LOG=1 DXVK_HUD=compiler gamescope --backend sdl -w 1920 -h 1080 -W 2560 -H 1600  -r 120 -f -- %command% -skipintro
+PROTON_LOG=1 DXVK_HUD=compiler gamescope --backend wayland -w 1920 -h 1080 -W 2560 -H 1600  -r 120 -f -- %command% -skipintro
