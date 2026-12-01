@@ -106,10 +106,13 @@
 
 #network.wifi {
     color: #35db37;
+ animation: bat-blink 0.3s infinite alternate;
 }
 
 #network.disconnected {
     color: #ff0000;
+ animation: bat-blink 0.5s infinite alternate;
+
 }
 
 #custom-nload {
