@@ -47,11 +47,11 @@ if [ "$connected_count" -gt 0 ]; then
         battery=$(printf '%s\n' "$info" | sed -n 's/.*Battery Percentage:.*(\([0-9]\{1,3\}\)).*/\1/p' | head -n 1)
 
         if [ -n "$battery" ]; then
-            rows="${rows}${name} (${battery}%)"
+            rows="${rows}Name: ${name}\nMAC: ${mac}\nBattery: ${battery}%"
         else
-            rows="${rows}${name}"
+            rows="${rows}Name: ${name}\nMAC: ${mac}"
         fi
-        rows="${rows}"$'\n'
+        rows="${rows}"$'\n\n'
 
         if [ -z "$first_name" ]; then
             first_name="$name"
@@ -62,11 +62,7 @@ if [ "$connected_count" -gt 0 ]; then
     # Trim trailing newline for tooltip.
     rows="${rows%$'\n'}"
 
-    if [ -n "$first_battery" ]; then
-        text="$ICON $first_name ($first_battery%)"
-    else
-        text="$ICON $first_name"
-    fi
+    text="$ICON"
 
     if [ -n "$first_battery" ]; then
         if [ "$first_battery" -le 15 ]; then
