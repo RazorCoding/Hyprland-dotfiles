@@ -33,7 +33,7 @@
 "custom/sep",
 "custom/cava",
 "custom/sep",
-"bluetooth",
+"custom/bluetooth",
 "custom/sep",
   "network",
 
@@ -83,15 +83,12 @@
   },
 
 
-  "bluetooth": {
-	// "controller": "controller1", // specify the alias of the controller if there are more than 1 on the system
-	"format": "",
-	"format-disabled": "", // an empty format will hide the module
-	"format-connected": "",
-	"tooltip-format": "{controller_alias}\t{controller_address}",
-	"tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
-	"tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
-        "on-click": "rfkill unblock bluetooth; if bluetoothctl show | grep -q \"Powered: yes\"; then bluetoothctl power off; else bluetoothctl power on && sleep 2 && bluetoothctl connect 22:99:35:E6:50:44; fi"
+  "custom/bluetooth": {
+    "exec": "~/.config/waybar/scripts/bluetooth.sh",
+    "interval": 10,
+    "return-type": "json",
+    "tooltip": true,
+    "on-click": "rfkill unblock bluetooth; if bluetoothctl show | grep -q \"Powered: yes\"; then bluetoothctl power off; else bluetoothctl power on && sleep 2 && bluetoothctl connect 22:99:35:E6:50:44; fi"
   },
   "sway/scratchpad": {
     "format": "{icon} {count}",
