@@ -62,9 +62,9 @@ if [ "$connected_count" -gt 0 ]; then
     rows="${rows%$'\n'}"
 
     if [ -n "$first_battery" ]; then
-        text="$ICON $first_name ($first_battery%)"
+        text="$ICON $first_battery%"
     else
-        text="$ICON $first_name"
+        text="$ICON"
     fi
 
     if [ -n "$first_battery" ]; then
