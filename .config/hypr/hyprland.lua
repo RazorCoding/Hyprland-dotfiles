@@ -134,6 +134,22 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "gamescope",
+    match = {
+        class = "^gamescope$",
+    },
+    workspace = "5",
+})
+
+hl.window_rule({
+    name = "gamescope-initial",
+    match = {
+        initial_class = "^gamescope$",
+    },
+    workspace = "5",
+})
+
+hl.window_rule({
     name = "chromium-ws2",
     match = {
         class = "^chromium$",
@@ -259,8 +275,8 @@ hl.config({
     },
     general = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        gaps_in = 4,
-        gaps_out =4,
+        gaps_in = 3,
+        gaps_out =3,
         border_size = 0,
         col = {
             active_border = { colors = { "rgb(ff0048)", "rgb(ff0048)" }, angle = 45 },
