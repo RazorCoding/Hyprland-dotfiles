@@ -10,7 +10,7 @@
 }
 
 #waybar {
-	  font-size: 23px;
+	  font-size: 22px;
     background: rgba(30, 30, 30, 0.96);    
     color: #d4d4d4;
 }
@@ -99,9 +99,9 @@
 
 #custom-cava
 {
-	font-size: 21px;
+	font-size: 23px;
         padding: 0 10px;
-        color: rgba(207, 17, 17,0.4);   /* transparent red */
+        color: rgba(207, 17, 17,0.7);   /* transparent red */
 }
 
 #network.wifi {
