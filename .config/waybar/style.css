@@ -205,7 +205,6 @@
 }
 #custom-bluetooth.connected {
 	color: #51ff00;
-       animation: bat-blink 0.3s infinite alternate;
 }
 #custom-bluetooth.warning {
 	color: #ff8400;

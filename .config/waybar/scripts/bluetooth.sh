@@ -41,7 +41,8 @@ if [ "$connected_count" -gt 0 ]; then
         [ -z "$mac" ] && continue
         info=$(run_bt info "$mac")
 
-        name="Headphones"
+        name=$(printf '%s\n' "$info" | sed -n 's/^[[:space:]]*Name:[[:space:]]*//p' | head -n 1)
+        [ -z "$name" ] && name="$mac"
 
         battery=$(printf '%s\n' "$info" | sed -n 's/.*Battery Percentage:.*(\([0-9]\{1,3\}\)).*/\1/p' | head -n 1)
 
@@ -62,9 +63,9 @@ if [ "$connected_count" -gt 0 ]; then
     rows="${rows%$'\n'}"
 
     if [ -n "$first_battery" ]; then
-        text="$ICON $first_battery%"
+        text="$ICON $first_name ($first_battery%)"
     else
-        text="$ICON"
+        text="$ICON $first_name"
     fi
 
     if [ -n "$first_battery" ]; then
