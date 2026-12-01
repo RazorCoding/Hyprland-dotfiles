@@ -47,9 +47,9 @@ if [ "$connected_count" -gt 0 ]; then
         battery=$(printf '%s\n' "$info" | sed -n 's/.*Battery Percentage:.*(\([0-9]\{1,3\}\)).*/\1/p' | head -n 1)
 
         if [ -n "$battery" ]; then
-            rows="${rows}Name: ${name}\nMAC: ${mac}\nBattery: ${battery}%"
+            rows="${rows}Name: ${name}"$'\n'"MAC: ${mac}"$'\n'"Battery: ${battery}%"
         else
-            rows="${rows}Name: ${name}\nMAC: ${mac}"
+            rows="${rows}Name: ${name}"$'\n'"MAC: ${mac}"
         fi
         rows="${rows}"$'\n\n'
 
