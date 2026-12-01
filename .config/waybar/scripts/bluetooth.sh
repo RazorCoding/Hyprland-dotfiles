@@ -35,6 +35,7 @@ connected_count=$(printf '%s\n' "$connected_macs" | grep -c . 2>/dev/null || tru
 if [ "$connected_count" -gt 0 ]; then
     first_name=""
     first_battery=""
+    first_mac=""
     rows=""
 
     while IFS= read -r mac; do
@@ -56,6 +57,7 @@ if [ "$connected_count" -gt 0 ]; then
         if [ -z "$first_name" ]; then
             first_name="$name"
             first_battery="$battery"
+            first_mac="$mac"
         fi
     done <<< "$connected_macs"
 
@@ -76,8 +78,12 @@ if [ "$connected_count" -gt 0 ]; then
         class="connected"
     fi
 
-    emit_json "$text" "Bluetooth connected:
-$rows" "$class" "$class"
+    if [ -n "$first_battery" ]; then
+        tooltip="Bluetooth connected: ${first_name} | MAC: ${first_mac} | Battery: ${first_battery}%"
+    else
+        tooltip="Bluetooth connected: ${first_name} | MAC: ${first_mac}"
+    fi
+    emit_json "$text" "$tooltip" "$class" "$class"
 else
     paired_count=$(run_bt devices Paired | grep -c '^Device ' 2>/dev/null || true)
     [ -z "$paired_count" ] && paired_count=0

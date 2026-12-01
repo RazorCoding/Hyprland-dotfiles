@@ -10,7 +10,7 @@
 }
 
 #waybar {
-	  font-size: 23px;
+	  font-size: 25px;
     background: rgba(30, 30, 30, 0.96);    
     color: #d4d4d4;
 }
@@ -204,7 +204,8 @@
 	color: #51ff00;
 }
 #custom-bluetooth.connected {
-	color: #51ff00;
+	color: #bd93f9;
+       animation: bat-blink 0.3s infinite alternate;
 }
 #custom-bluetooth.warning {
 	color: #ff8400;
@@ -217,5 +218,9 @@
 {
 	font-size: 22px;
 	color: #03c6fc;
+}
+
+tooltip, tooltip label {
+    font-size: 25px;
 }
 
