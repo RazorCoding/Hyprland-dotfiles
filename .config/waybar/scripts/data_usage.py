@@ -82,7 +82,7 @@ elif pct >= 70:
 else:
     cls = "normal"
 
-text = f"\u2193 {fmt_bytes(total_rx)}/{LIMIT_GB}G  \u2191 {fmt_bytes(total_tx)}"
+text = f"\u2193{fmt_bytes(total_rx)}/{LIMIT_GB}G \u2191{fmt_bytes(total_tx)}"
 tooltip = ("Data usage (billing cycle)\n"
            f"Downloaded: {fmt_bytes(total_rx)} / {LIMIT_GB} GB ({pct:.1f}%)\n"
            f"Uploaded: {fmt_bytes(total_tx)}\n"

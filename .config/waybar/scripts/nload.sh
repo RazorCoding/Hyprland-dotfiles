@@ -35,7 +35,7 @@ tx_human=$(numfmt --to=iec $tx_rate 2>/dev/null || echo "$tx_rate")
 rx_total=$(numfmt --to=iec $curr_rx 2>/dev/null || echo "$curr_rx")
 tx_total=$(numfmt --to=iec $curr_tx 2>/dev/null || echo "$curr_tx")
 
-text="↓ ${rx_human}B/s   ↑ ${tx_human}B/s"
+text="↓${rx_human}B/s ↑${tx_human}B/s"
 tooltip="nload ${IFACE}\n↓ now: ${rx_human}B/s\n↑ now: ${tx_human}B/s\n↓ total: ${rx_total}B\n↑ total: ${tx_total}B"
 
 printf '{"text": "%s", "tooltip": "%s", "class": "nload"}\n' "$text" "$tooltip"
