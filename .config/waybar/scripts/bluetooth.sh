@@ -69,14 +69,18 @@ if [ "$connected_count" -gt 0 ]; then
     if [ -n "$first_battery" ]; then
         if [ "$first_battery" -le 15 ]; then
             class="critical"
-        elif [ "$first_battery" -le 35 ]; then
-            class="warning"
+            battery_color="red"
         else
             class="connected"
+            battery_color="white"
         fi
+        text_with_battery="<span color='$battery_color'>$first_battery%</span>"
     else
         class="connected"
+        text_with_battery=""
     fi
+
+    text="$ICON $text_with_battery"
 
     if [ -n "$first_battery" ]; then
         tooltip="Bluetooth connected: ${first_name} | MAC: ${first_mac} | Battery: ${first_battery}%"
