@@ -106,7 +106,6 @@
 
 #network.wifi {
     color: #35db37;
- animation: bat-blink 0.3s infinite alternate;
 }
 
 #network.disconnected {
