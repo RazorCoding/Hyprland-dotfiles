@@ -168,6 +168,7 @@
 },
 "network": {
   "interface": "wlo1",
+  "on-click-right": "~/.config/waybar/scripts/wifi_menu.sh",
   "format-wifi": "",
   "format-disconnected": "",
   "tooltip-format": "SSID: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}\n↓ {bandwidthDownBits} ↑ {bandwidthUpBits}",
@@ -182,6 +183,7 @@
 },
 
 "custom/data_usage": {
+    "format": "[{}]",
     "exec": "python3 ~/.config/waybar/scripts/data_usage.py",
     "interval": 5,
     "return-type": "json",
