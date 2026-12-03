@@ -168,7 +168,6 @@
 },
 "network": {
   "interface": "wlo1",
-  "on-click-right": "~/.config/waybar/scripts/wifi_menu.sh",
   "format-wifi": "",
   "format-disconnected": "",
   "tooltip-format": "SSID: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}\n↓ {bandwidthDownBits} ↑ {bandwidthUpBits}",
