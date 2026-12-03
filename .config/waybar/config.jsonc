@@ -83,13 +83,12 @@
 
 
   "custom/bluetooth": {
-    "exec": "~/.config/waybar/scripts/bluetooth.sh",
-    "interval": 10,
+    "exec": "if bluetoothctl show | grep -q 'Powered: yes'; then echo '{\"text\":\"\",\"class\":\"connected\",\"tooltip\":\"Bluetooth ON\"}'; else echo '{\"text\":\"\",\"class\":\"disconnected\",\"tooltip\":\"Bluetooth OFF\"}'; fi",
+    "interval": 1,
     "return-type": "json",
     "tooltip": true,
-    "on-click": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl disconnect 22:99:35:E6:50:44; bluetoothctl power off; else bluetoothctl power on; sleep 1; bluetoothctl connect 22:99:35:E6:50:44; fi",
-    "on-click-right": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl power off; else bluetoothctl power on; fi"
-  },
+    "on-click": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl power off; else bluetoothctl power on; sleep 1; bluetoothctl connect 22:99:35:E6:50:44; fi"
+},
   "sway/scratchpad": {
     "format": "{icon} {count}",
     "show-empty": false,
