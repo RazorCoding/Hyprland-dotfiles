@@ -174,7 +174,6 @@
   "interval": 3
 },
 "custom/nload": {
-    "format": "[{}]",
     "exec": "~/.config/waybar/scripts/nload.sh",
     "interval": 3,
     "return-type": "json",
@@ -182,7 +181,6 @@
 },
 
 "custom/data_usage": {
-    "format": "[{}]",
     "exec": "python3 ~/.config/waybar/scripts/data_usage.py",
     "interval": 5,
     "return-type": "json",
