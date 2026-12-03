@@ -209,10 +209,11 @@
     }
 }
 #custom-bluetooth.on {
-	color: #ff0000;
+	color: #00ff00;
 }
 #custom-bluetooth.connected {
-	color: #ff0000;
+	color: #00ff00;
+	animation: blink-very-fast 0.1s infinite alternate;
 }
 #custom-bluetooth.warning {
 	color: #ff8400;

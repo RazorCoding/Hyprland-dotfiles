@@ -87,8 +87,8 @@
     "interval": 10,
     "return-type": "json",
     "tooltip": true,
-    "on-click": "~/.config/waybar/scripts/bluetooth_power_on.sh",
-    "on-click-right": "~/.config/waybar/scripts/bluetooth_menu.sh"
+    "on-click": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl disconnect 22:99:35:E6:50:44; bluetoothctl power off; else bluetoothctl power on; sleep 1; bluetoothctl connect 22:99:35:E6:50:44; fi",
+    "on-click-right": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl power off; else bluetoothctl power on; fi"
   },
   "sway/scratchpad": {
     "format": "{icon} {count}",
