@@ -288,7 +288,7 @@ hl.config({
     },
     decoration = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        rounding = 6,
+        rounding = 8,
         blur = {
             enabled = true,
             size = 4,
