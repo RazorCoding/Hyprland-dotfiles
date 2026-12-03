@@ -106,7 +106,7 @@
 
 #network.wifi {
     color: #35db37;
-    animation: blink-very-fast 0.1s infinite alternate;
+    animation: blink-very-fast 0.3s infinite alternate;
 }
 
 #network.disconnected {
