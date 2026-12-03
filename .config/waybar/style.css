@@ -106,6 +106,7 @@
 
 #network.wifi {
     color: #35db37;
+    animation: blink-very-fast 0.1s infinite alternate;
 }
 
 #network.disconnected {
@@ -199,17 +200,27 @@
 #custom-bluetooth.off {
 	color: #d4d4d4;
 }
+@keyframes blink-very-fast {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0.05;
+    }
+}
 #custom-bluetooth.on {
-	color: #51ff00;
+	color: #ff0000;
 }
 #custom-bluetooth.connected {
-	color: #1bc24d;
+	color: #ff0000;
 }
 #custom-bluetooth.warning {
 	color: #ff8400;
+	animation: blink-very-fast 0.1s infinite alternate;
 }
 #custom-bluetooth.critical {
 	color: #ff0000;
+	animation: blink-very-fast 0.1s infinite alternate;
 }
 
 #custom-arch
