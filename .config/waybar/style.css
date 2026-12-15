@@ -106,7 +106,7 @@
 
 #network.wifi {
     color: #0ff000;
-    /*animation: blink-very-fast 0.6s infinite alternate;*/
+    animation: blink-very-fast 0.0s infinite alternate;
 }
 
 #network.disconnected {
@@ -191,7 +191,7 @@
 }
 #custom-bluetooth.connected{
 	color: #17cee6;
-        /* animation: blink-very-fast 0.4s infinite alternate;*/
+         animation: blink-very-fast 0.0s infinite alternate;
  	
 
 }
