@@ -81,8 +81,8 @@
 	font-size: 23px;
 }
 #idle_inhibitor.activated{
-	color: #ff2f00;
-	
+	color: #0ff000;
+    animation: blink-very-fast 0.0s infinite alternate;	
 }
 #idle_inhibitor.deactivated{
 	color: #fff;
