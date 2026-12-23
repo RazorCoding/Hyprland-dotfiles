@@ -1,4 +1,4 @@
-theme = "rainbow-prism"
+theme = "ruby-spectrum"
 
 [editor]
 line-number = "relative"

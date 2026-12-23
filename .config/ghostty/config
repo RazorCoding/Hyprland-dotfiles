@@ -3,7 +3,7 @@
 theme = "Monokai Soda"
 #theme = "Abernathy"
 #theme = "Clu"
-background-opacity = 0.94
+background-opacity = 0.97
 window-decoration = false
 window-padding-x = 10
 window-padding-y = 10
@@ -40,4 +40,4 @@ shell-integration-features = no-cursor
 
 notify-on-command-finish = always
 notify-on-command-finish-action = notify
-notify-on-command-finish-after = 5s
+notify-on-command-finish-after = 10s

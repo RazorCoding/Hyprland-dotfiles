@@ -26,19 +26,17 @@
   "modules-right":[	  
   "custom/sep",
   "idle_inhibitor",
-  "custom/sep", 
+  "custom/sep",
+  "custom/bluetooth",
+  "custom/sep",
   "backlight",
- "custom/sep",
+  "custom/sep",
 "pulseaudio",
-"custom/sep",
+
 "custom/sep",
 "custom/cava",
 "custom/sep",
-"custom/bluetooth",
-"custom/sep",
   "network",
-  "custom/sep",
-  "custom/data_usage",
 
   "custom/sep",
     "battery",
@@ -85,11 +83,11 @@
 
 
   "custom/bluetooth": {
-    "exec": "if bluetoothctl show | grep -q 'Powered: yes'; then echo '{\"text\":\"\",\"class\":\"connected\",\"tooltip\":\"Bluetooth ON\"}'; else echo '{\"text\":\"\",\"class\":\"disconnected\",\"tooltip\":\"Bluetooth OFF\"}'; fi",
-    "interval": 1,
+    "exec": "~/.config/waybar/scripts/bluetooth.sh",
+    "interval": 2,
     "return-type": "json",
-    "tooltip": true,
-    "on-click": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl power off; else bluetoothctl power on; sleep 1; bluetoothctl connect 22:99:35:E6:50:44; fi"
+    "format": "{}",
+    "on-click": "~/.config/waybar/scripts/bluetooth-toggle.sh"
 },
   "sway/scratchpad": {
     "format": "{icon} {count}",
@@ -169,8 +167,8 @@
 },
 "network": {
   "interface": "wlo1",
-  "format-wifi": "",
-  "format-disconnected": "",
+  "format-wifi": "||",
+  "format-disconnected": "//",
   "tooltip-format": "SSID: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}\n↓ {bandwidthDownBits} ↑ {bandwidthUpBits}",
   "interval": 3
 },
@@ -180,7 +178,6 @@
     "return-type": "json",
     "tooltip": true
 },
-
 "custom/data_usage": {
     "exec": "python3 ~/.config/waybar/scripts/data_usage.py",
     "interval": 5,
@@ -228,7 +225,7 @@
 "custom/arch": {
     "format": "",
     "tooltip": false,
-    "on-click": "/usr/bin/swayimg ~/.config/hypr/scripts/920913024_18439703131196058_841004425472890908_n.webp"
+    "on-click": "imv ~/.config/hypr/scripts/920913024_18439703131196058_841004425472890908_n.webp"
 
 },
   "custom/net": {

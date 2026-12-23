@@ -118,7 +118,7 @@ preserve_swapchain_image_count = true
 
 [[profile]]
 active_in = "CombatMaster.exe"
-flow_scale = 1.0
+flow_scale = 0.8
 multiplier = 2
 name = "Combat Master"
 override_present_mode = true
@@ -134,4 +134,24 @@ name = "GOALS"
 override_present_mode = true
 pacing_mode = "vsync"
 performance_mode = false
+preserve_swapchain_image_count = false
+
+[[profile]]
+active_in = [ "GTA5.exe", "GTA5_BE.exe" ]
+flow_scale = 0.8
+multiplier = 2
+name = "Gta5"
+override_present_mode = true
+pacing_mode = "vsync"
+performance_mode = true
+preserve_swapchain_image_count = false
+
+[[profile]]
+active_in = "cs2"
+flow_scale = 0.8
+multiplier = 2
+name = "cs2"
+override_present_mode = true
+pacing_mode = "vsync"
+performance_mode = true
 preserve_swapchain_image_count = false

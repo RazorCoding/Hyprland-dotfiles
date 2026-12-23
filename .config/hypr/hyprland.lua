@@ -168,7 +168,7 @@ hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliph
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("bluetoothctl connect 22:99:35:E6:50:44"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("env -u VK_LOADER_DRIVERS_DISABLE prime-run steam"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("prime-run steam"))
 hl.bind(mainMod .. " + TAB", hl.dsp.focus({workspace = "e+1"}))
 hl.bind(mainMod .. " + left", hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ workspace = "e+1" }))
@@ -262,8 +262,8 @@ hl.config({
     },
     general = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        gaps_in = 3,
-        gaps_out =3,
+        gaps_in = 4,
+        gaps_out =4,
         border_size = 0,
         col = {
             active_border = { colors = { "rgb(ff0048)", "rgb(ff0048)" }, angle = 45 },
@@ -275,7 +275,7 @@ hl.config({
     },
     decoration = {
         -- See https://wiki.hyprland.org/Configuring/Variables/ for more
-        rounding = 4,
+        rounding = 6,
         blur = {
             enabled = true,
             size = 8,
@@ -348,7 +348,7 @@ hl.config({
 hl.on("hyprland.start", function()
    --- hl.exec_cmd("hypridle")
       hl.exec_cmd ("chromium")  
-      hl.exec_cmd ("env -u VK_LOADER_DRIVERS_DISABLE prime-run steam")
+      hl.exec_cmd ("prime-run steam")
     hl.exec_cmd("waybar")
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("hypridle")
