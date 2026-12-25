@@ -65,7 +65,7 @@
   "9": "Work3",
   "10": "Work4",
   "focused": "●",
-  "urgent": "[Ale]",
+  "urgent": "[Alert]",
   
   
 }
@@ -167,7 +167,7 @@
 },
 "network": {
   "interface": "wlo1",
-  "format-wifi": "||",
+  "format-wifi": "//",
   "format-disconnected": "//",
   "tooltip-format": "SSID: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}\n↓ {bandwidthDownBits} ↑ {bandwidthUpBits}",
   "interval": 3
