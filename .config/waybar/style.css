@@ -82,7 +82,7 @@
 }
 #idle_inhibitor.activated{
 	color: #999999;
-    animation: blink-very-fast 0.0s infinite alternate;	
+
 }
 #idle_inhibitor.deactivated{
 	color: #fff;
@@ -190,10 +190,7 @@
 	color: #d4d4d4;
 }
 #custom-bluetooth.connected{
-	color: #0ff000;
-        animation: blink-very-fast 0.0s infinite alternate;
- 	
-
+	color: #999999;
 }
 @keyframes blink-very-fast {
     from {

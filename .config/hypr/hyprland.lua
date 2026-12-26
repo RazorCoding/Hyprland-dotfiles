@@ -166,7 +166,6 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("hyprshutdown ; hyprctl dispatch exit
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("bluetoothctl connect 22:99:35:E6:50:44"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("/home/Gnana/.config/hypr/scripts/steam-wait.sh"))
 hl.bind(mainMod .. " + TAB", hl.dsp.focus({workspace = "e+1"}))
