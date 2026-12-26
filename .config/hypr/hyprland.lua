@@ -155,7 +155,7 @@ hl.window_rule({
 
 
 local mainMod = "SUPER"
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("./.config/hypr/scripts/toggle-touchpad.sh"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("~/.config/hypr/scripts/toggle-touchpad.sh"))
 hl.bind(mainMod .. " + U", hl.dsp.exec_cmd("wofi-emoji"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("killall -9 waybar 2>/dev/null; waybar &"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
@@ -168,7 +168,7 @@ hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliph
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("bluetoothctl connect 22:99:35:E6:50:44"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("prime-run steam"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("/home/Gnana/.config/hypr/scripts/steam-wait.sh"))
 hl.bind(mainMod .. " + TAB", hl.dsp.focus({workspace = "e+1"}))
 hl.bind(mainMod .. " + left", hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ workspace = "e+1" }))
@@ -348,7 +348,7 @@ hl.config({
 hl.on("hyprland.start", function()
    --- hl.exec_cmd("hypridle")
       hl.exec_cmd ("chromium")  
-      hl.exec_cmd ("prime-run steam")
+      hl.exec_cmd ("/home/Gnana/.config/hypr/scripts/steam-wait.sh")
     hl.exec_cmd("waybar")
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("hypridle")
