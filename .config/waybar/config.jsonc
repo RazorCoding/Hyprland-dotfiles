@@ -167,7 +167,7 @@
 },
 "network": {
   "interface": "wlo1",
-  "format-wifi": "/adjkds/",
+  "format-wifi": "//",
   "format-disconnected": "//",
   "tooltip-format": "SSID: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}\n↓ {bandwidthDownBits} ↑ {bandwidthUpBits}",
   "interval": 3
