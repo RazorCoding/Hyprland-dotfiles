@@ -1,6 +1,6 @@
 // -*- mode: jsonc -*-
 {
-  "position": "top",
+  "position": "bottom",
   "mode": "dock",
  "layer": "overlay",
 "exclusive": false,
