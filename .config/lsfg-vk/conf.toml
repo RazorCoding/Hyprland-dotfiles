@@ -38,7 +38,7 @@ preserve_swapchain_image_count = true
 
 [[profile]]
 active_in = "FarCry4.exe"
-flow_scale = 0.75
+flow_scale = 0.8
 multiplier = 2
 name = "FarCry"
 override_present_mode = true
