@@ -25,6 +25,7 @@ selection-foreground = #f8f8f2
 
 # -------- FONT --------
 font-family = "Iosevka SS18"
+font-codepoint-map = U+1F642=Noto Color Emoji
 font-size = 19.5
 adjust-cell-width = 0
 font-style = regular
