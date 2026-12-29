@@ -1,0 +1,1 @@
+PROTON_LOG=1 gamescope_drm_debPROTON_LOG=1 gamescope_drm_debug_disable_explicit_sync=1 gamescope --backend sdl -W 1920 -H 1080 -w 1280 -h 720 -F fsr -f --force-grab-cursor -- %command% 
