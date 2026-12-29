@@ -137,8 +137,8 @@ performance_mode = false
 preserve_swapchain_image_count = false
 
 [[profile]]
-active_in = [ "GTA5.exe", "GTA5_BE.exe" ]
-flow_scale = 0.8
+active_in = "GTA5_Enhanced.exe"
+flow_scale = 1.0
 multiplier = 2
 name = "Gta5"
 override_present_mode = true
