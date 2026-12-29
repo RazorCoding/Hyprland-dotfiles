@@ -154,6 +154,7 @@ hl.window_rule({
 })
 
 
+
 local mainMod = "SUPER"
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("~/.config/hypr/scripts/toggle-touchpad.sh"))
 hl.bind(mainMod .. " + U", hl.dsp.exec_cmd("wofi-emoji"))
